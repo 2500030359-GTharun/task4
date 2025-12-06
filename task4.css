@@ -1,0 +1,25 @@
+.container{
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    height: 360px;
+    width: 400px;
+    border-radius: 10px;
+    background-color: darkkhaki;
+    position: absolute;
+    right: 30%;
+}
+
+button{
+    width: 160px;
+    border-radius: 5px;
+    background-color: rgb(15, 210, 15);
+    color: black;
+
+}
+
+button:hover{
+    transition-duration: 0.2s;
+    background-color:rgb(16, 243, 16);
+
+}
